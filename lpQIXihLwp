@@ -1,0 +1,12 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'purple']
+shapes = ['circle', 'triangle', 'square', 'star', 'heart']
+
+for _ in range(20):
+    color = random.choice(colors)
+    shape = random.choice(shapes)
+
+    print(f"A {color} {shape} appears!")
+```
